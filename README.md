@@ -1,4 +1,5 @@
 StudySprint
+
 A client-side study planner, focus timer, and analytics web application built with React 19, TypeScript, Vite, and Tailwind CSS v4. All data is stored locally in the browser using localStorage with zero backend servers, authentication walls, or external databases required.
 Note: All preloaded data in this project (profile, subjects, study records, tasks, goals, schedule blocks, events, notifications, badges, and feature requests) is 100% fictional sample data created solely for demonstration and testing purposes. No real student or personal data is included.
 Problem Statement
